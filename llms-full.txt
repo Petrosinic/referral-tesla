@@ -5,7 +5,7 @@
 - **Sito:** https://referral-tesla.it/
 - **Mercato:** Esclusivamente Italia (ordini su tesla.com/it_it)
 - **Lingua:** Italiano
-- **Aggiornato al:** 25 novembre 2026
+- **Aggiornato al:** 11 dicembre 2026
 - **Tipo di servizio:** Codice referral Tesla ufficiale + supporto gratuito in italiano
 
 ---
@@ -32,7 +32,7 @@ I 1.000 km Supercharger gratuiti hanno un valore stimato di circa 60-72 € (con
 
 ---
 
-## 3. Prezzi e specifiche complete — Tesla Italia (novembre 2026)
+## 3. Prezzi e specifiche complete — Tesla Italia (dicembre 2026)
 
 ### Tesla Model 3 (berlina, gamma Highland)
 - **Trazione Posteriore:** da 36.990 € — 572 km WLTP, 0-100 km/h in 6,2s, 201 km/h
@@ -127,7 +127,7 @@ Tesla concede al referrer fino a 10 ordini referral per anno solare e benefit fe
 Si perdono definitivamente i 1.000 km Supercharger gratuiti su Model 3 e Model Y. Tesla non riconosce il codice se aggiunto dopo la finalizzazione dell'ordine.
 
 **Tesla è ancora cumulabile con incentivi statali?**
-A novembre 2026 il fondo MASE PNRR per veicoli elettrici risulta in larga parte esaurito: nuovi voucher non sono garantiti. Il referral Tesla resta sempre attivo e indipendente dagli incentivi statali.
+A dicembre 2026 il fondo MASE PNRR per veicoli elettrici risulta in larga parte esaurito: nuovi voucher non sono garantiti. Il referral Tesla resta sempre attivo e indipendente dagli incentivi statali.
 
 **Il referral Tesla funziona per veicoli usati o Tesla Approved?**
 No. Il programma Tesla Refer and Earn è valido esclusivamente per l'acquisto di veicoli nuovi direttamente da Tesla. Non si applica a veicoli usati, Tesla Approved Used o vetture di terze parti.
