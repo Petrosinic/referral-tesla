@@ -98,9 +98,9 @@
       "image": {
         "@type": "ImageObject",
         "url": "https://referral-tesla.it/images/nicola.jpg",
-        "caption": "Nicola Petrosino, proprietario Tesla Model 3 dal 2021"
+        "caption": "Nicola Petrosino, proprietario Tesla dal 2021"
       },
-      "description": "Proprietario Tesla Model 3 dal 2021 ed ex proprietario Model Y. Offre supporto gratuito in italiano agli acquirenti Tesla con il codice referral alessandro680712.",
+      "description": "Proprietario Tesla dal 2021: Model 3, poi Model Y e oggi Model 3 Highland. Offre supporto gratuito in italiano agli acquirenti Tesla con il codice referral alessandro680712.",
       "jobTitle": "Tesla Owner & Referral Advisor",
       "knowsAbout": ["Tesla Model 3", "Tesla Model Y", "Programma Referral Tesla", "Supercharger", "Auto Elettriche"],
       "sameAs": ["https://www.facebook.com/nicola.petrosino.79"],
@@ -447,6 +447,20 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 .testimonials-section{display:none}
 
 /* Responsive */
+/* esperienza personale: dati dal Passaporto Tesla */
+.my-year{margin:64px 0}
+.my-year h2{font-size:clamp(1.4rem,3.2vw,1.9rem);font-weight:800;margin-bottom:12px}
+.my-year h3{font-size:1.15rem;font-weight:700;margin:30px 0 8px;color:var(--ink)}
+.my-year p{color:var(--ink2);line-height:1.7;max-width:68ch}
+.my-year-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:48px;align-items:start}
+.my-year-stats{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin:26px 0 0}
+.my-year-stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;border-top:1px solid var(--line);padding-top:12px}
+.my-year-stats dd{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;line-height:1.15;letter-spacing:-.02em;color:var(--ink)}
+.my-year-stats dt{font-size:.95rem;color:var(--muted)}
+.my-year-shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.my-year-shots img{width:100%;height:auto;display:block;border-radius:var(--r)}
+.my-year-shots figcaption{font-size:.88rem;color:var(--muted);line-height:1.5;margin-top:8px}
+@media (max-width:900px){.my-year-grid{grid-template-columns:1fr;gap:32px}.my-year-shots{max-width:440px}}
 @media (max-width:768px){
   .container{padding:26px 16px}
   h1{font-size:1.95rem}
@@ -590,6 +604,42 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 </a>
 </div>
 
+<!-- Esperienza diretta: dati reali dal Passaporto 2026 dell'app Tesla -->
+<section class="my-year" id="il-mio-2026">
+<div class="my-year-grid">
+<div>
+<h2>Il mio 2026 in Tesla, numeri alla mano</h2>
+<p>Questi dati arrivano dal Passaporto 2026, il riepilogo annuale dell'app Tesla, e riguardano la mia Model 3 Highland.</p>
+<dl class="my-year-stats">
+<div><dt>ricariche ai Supercharger</dt><dd>59</dd></div>
+<div><dt>stazioni Supercharger diverse</dt><dd>16</dd></div>
+<div><dt>di energia ricaricata in totale</dt><dd>3,6 MWh</dd></div>
+<div><dt>di autonomia aggiunta</dt><dd>16.040 km</dd></div>
+</dl>
+<h3>Quanto valgono davvero 1.000 km gratis</h3>
+<p>Rispetto alla mia autonomia ricaricata in un anno, sono circa un sedicesimo. Non cambiano il costo dell'auto, ma possono coprire un viaggio lungo. Il mio più lungo del 2026 è andato dal Nord Italia a sud di Roma, con soste in 4 Supercharger.</p>
+<h3>Quanto uso la guida assistita</h3>
+<p>Uso il Tesla Assisted Driving dal 20 novembre 2026, il giorno dell'approvazione in Italia. Da allora ho percorso 1.270 km, di cui 824 con la guida assistita: il 65%. Il tratto più lungo è stato di 85 km. Resta un sistema di livello 2: chi guida deve essere sempre attento. Costi e requisiti sono nella <a href="#tesla-assisted-driving">sezione sul TAD</a>.</p>
+</div>
+<div class="my-year-shots">
+<figure>
+<picture>
+<source type="image/webp" srcset="images/passaporto-tesla-2026-supercharger.webp">
+<img src="images/passaporto-tesla-2026-supercharger.jpg" alt="Passaporto Tesla 2026: mappa dell'Italia con 59 sessioni di ricarica in 16 Supercharger" width="640" height="1170" loading="lazy" decoding="async">
+</picture>
+<figcaption>Le mie ricariche del 2026</figcaption>
+</figure>
+<figure>
+<picture>
+<source type="image/webp" srcset="images/passaporto-tesla-2026-guida-assistita.webp">
+<img src="images/passaporto-tesla-2026-guida-assistita.jpg" alt="Passaporto Tesla 2026: tratto più lungo con Tesla Assisted Driving, 85 km" width="640" height="1170" loading="lazy" decoding="async">
+</picture>
+<figcaption>Il mio tratto più lungo con la guida assistita</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
 <!-- Comparison table - High value for SEO and conversion -->
 <section class="compare-section" id="confronto-modelli">
 <h2>⚖️ Tesla Model 3 vs Model Y: quale scegliere</h2>
@@ -713,7 +763,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <!-- Original value content: guida pratica dall'esperienza del referrer -->
 <section class="info-section" id="guida-pratica" style="background:#fff;border-left:5px solid #1a1a1a">
 <h2>🧭 Guida pratica: come scegliere e ordinare la tua Tesla nel 2026</h2>
-<p>Ordino e seguo Tesla dal 2021, prima con una Model Y e oggi con una Model 3 Highland. Questa è la sintesi onesta di ciò che consiglio a chi sta per acquistare, al di là del codice referral.</p>
+<p>Ordino e seguo Tesla dal 2021: prima una Model 3, poi una Model Y e oggi una Model 3 Highland. Questa è la sintesi onesta di ciò che consiglio a chi sta per acquistare, al di là del codice referral.</p>
 
 <h3>Quanto valgono davvero i 1.000 km Supercharger gratuiti</h3>
 <p>Il bonus referral vale <strong>1.000 km di ricarica Supercharger gratis</strong>. In pratica, con un consumo medio reale di circa 16-18 kWh/100 km e un prezzo Supercharger che in Italia oscilla indicativamente tra 0,40 e 0,60 €/kWh, equivale a un risparmio dell'ordine di <strong>70-110 €</strong> di ricariche, accreditati direttamente sull'account Tesla alla consegna. Non è uno sconto sul prezzo dell'auto, ma energia reale che useresti comunque nei primi viaggi.</p>
@@ -767,7 +817,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <ul>
 <li><strong>Supporto 1:1 in italiano</strong> via WhatsApp prima, durante e dopo l'ordine</li>
 <li><strong>Consigli su configurazione</strong> e scelta degli optional davvero utili (e quelli da evitare)</li>
-<li><strong>Esperienza diretta</strong> da proprietario Tesla Model 3 dal 2021 e ex-proprietario Model Y</li>
+<li><strong>Esperienza diretta</strong> da proprietario Tesla dal 2021: Model 3, Model Y e oggi Model 3 Highland</li>
 <li><strong>Risposta rapida</strong> (di solito entro 1-2 ore in orario lavorativo)</li>
 <li><strong>Servizio 100% gratuito</strong>: nessun pagamento richiesto, mai</li>
 </ul>
@@ -778,14 +828,14 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <picture>
 <source type="image/webp" srcset="images/nicola.webp">
 <img class="ab-photo" src="images/nicola.jpg"
-  alt="Nicola Petrosino, proprietario Tesla Model 3 dal 2021, autore della guida al referral Tesla Italia"
+  alt="Nicola Petrosino, proprietario Tesla dal 2021, autore della guida al referral Tesla Italia"
   width="130" height="130" loading="lazy" decoding="async"
   itemprop="image"
   onerror="this.style.display='none'">
 </picture>
 <div class="ab-content">
 <h3>👋 Chi sono e perché fidarsi</h3>
-<p>Sono <strong itemprop="name">Nicola Petrosino</strong>, proprietario Tesla Model 3 dal 2021 e in passato proprietario Tesla Model Y. Conosco a fondo l'intero processo d'ordine Tesla per il mercato italiano — dalla configurazione alla consegna — e lo metto a disposizione di chi sta per acquistare la propria Tesla. Non sono un concessionario e non ricevo commissioni dagli acquirenti: il mio supporto è offerto gratuitamente, come espressione della mia passione per Tesla.</p>
+<p>Sono <strong itemprop="name">Nicola Petrosino</strong>, proprietario Tesla dal 2021. Ho avuto una Model 3 (2021-2022), poi una Model Y (2022-2023) e da novembre 2023 guido una Model 3 Highland. Conosco a fondo l'intero processo d'ordine Tesla per il mercato italiano — dalla configurazione alla consegna — e lo metto a disposizione di chi sta per acquistare la propria Tesla. Non sono un concessionario e non ricevo commissioni dagli acquirenti: il mio supporto è offerto gratuitamente, come espressione della mia passione per Tesla.</p>
 <div class="ab-credentials">
 <span>🏆 Tesla Owner dal 2021</span>
 <span>⚡ Esperienza diretta Model 3 e Model Y</span>
@@ -958,7 +1008,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <strong>Codice Referral Tesla 2026</strong><br>
 I vantaggi del programma <strong>Tesla Refer and Earn</strong> per Model 3 e Model Y possono variare nel tempo. Verifica i dettagli aggiornati sul sito ufficiale Tesla. Codice valido per ordini in Italia.<br><br>
 <strong>Disclaimer:</strong> I vantaggi aggiuntivi offerti su questo sito (supporto, consulenza) sono forniti gratuitamente come espressione della mia passione personale per i prodotti Tesla e sulla base della mia esperienza diretta come proprietario. Sono offerti indipendentemente dall'utilizzo del referral e senza alcun costo o obbligo. Il sito non richiede né accetta pagamenti per l'utilizzo del link referral. I benefici ufficiali sono erogati direttamente da Tesla secondo i Termini e Condizioni del programma.<br><br>
-<strong>Proprietario Tesla Model 3 dal 2021</strong>
+<strong>Proprietario Tesla dal 2021</strong>
 
 <p style="margin-top:18px;padding-top:18px;border-top:1px solid #e0e0e0;font-size:.88em">
 ℹ️ <strong>Trasparenza e fonti ufficiali:</strong> per le condizioni aggiornate del programma consulta i <a href="https://www.tesla.com/it_it/support/referral-program" target="_blank" rel="noopener noreferrer" style="color:#e82127;text-decoration:underline">Termini e Condizioni ufficiali del Programma Referral Tesla</a>.
