@@ -274,14 +274,20 @@ if (document.readyState === 'complete') {
 }
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" crossorigin>
 <style>
+/* Inter (latin, variabile) inline: evita il CSS bloccante di Google Fonts. Le riserve hanno le stesse proporzioni di Inter, cosi' il cambio font non sposta il layout (CLS). */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 800;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Fallback';font-weight:400 500;src:local('Arial');ascent-override:90.8%;descent-override:22.6%;line-gap-override:0%;size-adjust:106.7%}
+@font-face{font-family:'Inter Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT');ascent-override:94.2%;descent-override:23.5%;line-gap-override:0%;size-adjust:102.8%}
+@font-face{font-family:'Inter Fallback Android';font-weight:400 500;src:local('Roboto'),local('Roboto-Regular');ascent-override:90.5%;descent-override:22.5%;line-gap-override:0%;size-adjust:107%}
+@font-face{font-family:'Inter Fallback Android';font-weight:600 800;src:local('Roboto Bold'),local('Roboto-Bold');ascent-override:89.4%;descent-override:22.3%;line-gap-override:0%;size-adjust:108.3%}
 :root{
   --red:#E82127;--red-dark:#B91319;
   --ink:#0A0A0A;--ink2:#17171A;--muted:#5C5C62;
   --surface:#F5F5F7;--surface2:#FAFAFB;--line:#E6E6E9;--white:#fff;
   --r:14px;--r-lg:22px;--maxw:1120px;
-  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --sans:'Inter','Inter Fallback','Inter Fallback Android',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
