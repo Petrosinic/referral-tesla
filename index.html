@@ -373,7 +373,6 @@ h1 span{display:block}
 .social-proof-number{font-size:clamp(2.9rem,6vw,4.4rem);line-height:1;font-weight:600;letter-spacing:-.05em}
 .social-proof-text{order:-1;color:var(--muted);margin-bottom:8px}
 /* ---------- fascia foto ---------- */
-.band img{width:100%;height:clamp(260px,44vw,620px);object-fit:cover}
 /* ---------- titolo a sinistra, testo a destra ---------- */
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,6vw,88px);align-items:start}
 .split>h2{position:sticky;top:calc(var(--nav) + 36px);font-size:clamp(2rem,3.7vw,2.85rem);line-height:1.09}
@@ -395,6 +394,10 @@ h1 span{display:block}
 .topic .split-body ul:last-child{margin-bottom:0}
 /* ---------- il mio 2026 (nero) ---------- */
 .my-year{background:var(--black);color:#F5F5F7}
+.my-year{position:relative;overflow:hidden}
+.my-year-car{position:absolute;right:0;top:clamp(56px,7vw,96px);width:50%;max-width:760px;-webkit-mask:linear-gradient(90deg,transparent,#000 17%),linear-gradient(transparent,#000 16%,#000 82%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 17%),linear-gradient(transparent,#000 16%,#000 82%,transparent);mask-composite:intersect}
+.my-year>h2,.my-year>.lede,.my-year-stats{position:relative;z-index:1}
+.my-year>.lede{max-width:min(44ch,44%)}
 .my-year a{color:var(--red-on-black)}
 .my-year .cta-button{color:#fff}
 .my-year .lede{color:var(--muted-on-black)}
@@ -521,7 +524,7 @@ h1 span{display:block}
   .hero-image img{aspect-ratio:5/4}
   .split,.topic,.story,.models-grid,.container>.author-box{grid-template-columns:1fr}
   .split>h2{position:static}
-  .shot img,.band img{aspect-ratio:4/3;height:auto}
+  .shot img{aspect-ratio:4/3;height:auto}
   .bento{gap:14px}
   .tile{padding:26px 24px}
   .tile-wide{padding-bottom:0}
@@ -529,7 +532,9 @@ h1 span{display:block}
   .tile-half{flex-direction:column;padding:0}
   .tile-half .tile-text{padding:28px 24px;align-self:stretch}
   .tile-half img{width:100%;min-height:0;aspect-ratio:4/3}
-  .my-year-stats{grid-template-columns:1fr 1fr}
+  .my-year>.lede{max-width:none}
+  .my-year-car{position:static;width:calc(100% + 22px);max-width:none;margin:26px -22px 0 0}
+  .my-year-stats{grid-template-columns:1fr 1fr;margin-top:30px}
   .my-year-stats dd{font-size:clamp(1.75rem,8.6vw,2.6rem)}
   .my-year-shots{justify-self:start;max-width:none;gap:14px}
   .my-year-shots img{border-radius:20px}
@@ -646,11 +651,10 @@ h1 span{display:block}
 </div>
 </section>
 
-<div class="band"><img src="images/viaggio-toscana-alba-960.webp" srcset="images/viaggio-toscana-alba-960.webp 960w, images/viaggio-toscana-alba-1920.webp 1920w" sizes="100vw" alt="Strada tra le colline toscane all'alba" width="1920" height="1080" loading="lazy" decoding="async"></div>
-
 <section class="my-year" id="il-mio-2026">
 <h2>Il mio 2026 in Tesla, numeri alla mano</h2>
 <p class="lede">Questi dati arrivano dal Passaporto 2026, il riepilogo annuale dell'app Tesla, e riguardano la mia Model 3 Highland.</p>
+<img class="my-year-car" src="images/passaporto-tesla-2026-model-3.webp" alt="La mia Model 3 Highland nel Passaporto 2026 dell'app Tesla, con una livrea personalizzata" width="920" height="690" loading="lazy" decoding="async">
 <dl class="my-year-stats">
 <div><dt>ricariche ai Supercharger</dt><dd>59</dd></div>
 <div><dt>stazioni Supercharger diverse</dt><dd>16</dd></div>
