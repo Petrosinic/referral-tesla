@@ -28,7 +28,7 @@ Il codice non può essere aggiunto dopo aver finalizzato l'ordine: va applicato 
 | Tesla Model 3 (Trazione Posteriore, Premium, Performance) | 1.000 km di ricariche Supercharger gratuite |
 | Tesla Model Y (Trazione Posteriore, Premium, Performance) | 1.000 km di ricariche Supercharger gratuite |
 
-I 1.000 km Supercharger gratuiti hanno un valore stimato di circa 60-72 € (consumo medio 15-16 kWh/100 km, prezzo Supercharger ~0,38-0,45 €/kWh). I crediti scadono 12 mesi dopo l'accredito.
+I 1.000 km Supercharger gratuiti hanno un valore stimato di circa 60-110 € (consumo medio 15-18 kWh/100 km, prezzo Supercharger ~0,40-0,60 €/kWh). I crediti scadono 12 mesi dopo l'accredito.
 
 ---
 
@@ -115,7 +115,7 @@ Sì, completamente gratuito per l'acquirente. Il programma è gestito direttamen
 Sì. Funziona su tutte le versioni: Model 3 Trazione Posteriore (da 36.990 €), Premium (da 42.690 €) e Performance (da 57.490 €). Si ricevono sempre 1.000 km Supercharger gratuiti. Stessa regola per Model Y.
 
 **Quanto valgono in euro i 1.000 km Supercharger gratis?**
-Circa 60-72 €, considerando i prezzi Supercharger 2026 in Italia (~0,38-0,45 €/kWh) e un consumo medio di 15-16 kWh/100 km. Su percorsi autostradali il valore può salire a 80-100 €.
+Circa 60-110 €, considerando i prezzi Supercharger 2026 in Italia (~0,40-0,60 €/kWh) e un consumo medio di 15-18 kWh/100 km. In autostrada, dove si consuma di più, ci si avvicina al valore più alto.
 
 **Quando ricevo i 1.000 km Supercharger gratuiti?**
 Vengono accreditati automaticamente sull'account Tesla entro pochi giorni dalla consegna del veicolo, visibili nell'app Tesla > Account > Loyalty. Scadono dopo 12 mesi.

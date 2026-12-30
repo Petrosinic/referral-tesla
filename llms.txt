@@ -68,7 +68,7 @@ R: Sì, il programma referral Tesla è gratuito. Paghi lo stesso prezzo di listi
 R: No, è specifico per il mercato italiano. Tesla applica programmi referral diversi per ogni Paese.
 
 **D: Quanto valgono in euro i 1.000 km Supercharger?**
-R: Circa 60-72 € (con consumo medio 16 kWh/100 km e prezzo Supercharger ~0,40 €/kWh).
+R: Circa 60-110 € (con consumo medio 15-18 kWh/100 km e prezzo Supercharger ~0,40-0,60 €/kWh).
 
 **D: Quando ricevo i benefici?**
 R: Vengono accreditati automaticamente sul tuo account Tesla entro pochi giorni dalla consegna del veicolo. I crediti scadono dopo 12 mesi.
