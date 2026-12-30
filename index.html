@@ -49,14 +49,14 @@
 
 <!-- ========== ARTICLE FRESHNESS ========== -->
 <meta property="article:published_time" content="2025-11-12T00:00:00+01:00">
-<meta property="article:modified_time" content="2026-12-28T00:00:00+02:00">
+<meta property="article:modified_time" content="2026-12-30T00:00:00+01:00">
 <meta property="article:author" content="Nicola Petrosino">
 <meta property="article:section" content="Tesla Referral">
 <meta property="article:tag" content="Tesla,Referral,Supercharger,Model 3,Model Y">
 <meta name="twitter:label1" content="Tempo di lettura">
 <meta name="twitter:data1" content="4 minuti">
 <meta name="twitter:label2" content="Aggiornato">
-<meta name="twitter:data2" content="28 dicembre 2026">
+<meta name="twitter:data2" content="30 dicembre 2026">
 
 <!-- ========== FAVICON ========== -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico" />
@@ -115,7 +115,7 @@
       "isPartOf": { "@id": "https://referral-tesla.it/#website" },
       "about": { "@id": "https://referral-tesla.it/#service" },
       "datePublished": "2025-11-12T00:00:00+01:00",
-      "dateModified": "2026-12-28T00:00:00+02:00",
+      "dateModified": "2026-12-30T00:00:00+01:00",
       "inLanguage": "it-IT",
       "primaryImageOfPage": "https://referral-tesla.it/images/tesla-model3-1200.jpg",
       "speakable": {
@@ -242,7 +242,7 @@
       "@id": "https://referral-tesla.it/#article",
       "headline": "Codice Referral Tesla 2026: come ottenere 1000 km Supercharger gratis con alessandro680712",
       "datePublished": "2025-11-12T00:00:00+01:00",
-      "dateModified": "2026-12-28T00:00:00+02:00",
+      "dateModified": "2026-12-30T00:00:00+01:00",
       "author": { "@id": "https://referral-tesla.it/#person" },
       "publisher": { "@id": "https://referral-tesla.it/#person" },
       "image": "https://referral-tesla.it/images/tesla-model3-1200.jpg",
@@ -461,6 +461,46 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 .my-year-shots img{width:100%;height:auto;display:block;border-radius:var(--r)}
 .my-year-shots figcaption{font-size:.88rem;color:var(--muted);line-height:1.5;margin-top:8px}
 @media (max-width:900px){.my-year-grid{grid-template-columns:1fr;gap:32px}.my-year-shots{max-width:440px}}
+/* menu in alto */
+.top-bar{position:static}
+[id]{scroll-margin-top:88px}
+.site-header{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1px solid var(--line)}
+.site-header-in{max-width:var(--maxw);height:64px;margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:22px}
+.site-name{font-weight:800;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.site-nav{margin-left:auto}
+.site-nav ul{list-style:none;display:flex;gap:20px}
+.site-nav a{display:block;padding:12px 0;font-size:.9rem;font-weight:500;color:var(--ink2);text-decoration:none;white-space:nowrap}
+.site-nav a:hover{color:var(--red)}
+.nav-cta{background:var(--red);color:#fff;padding:10px 20px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.nav-cta:hover{background:var(--red-dark)}
+.nav-toggle{display:none;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--ink);font:600 .95rem var(--sans);cursor:pointer}
+.site-header a:focus-visible,.nav-toggle:focus-visible,.cta-button:focus-visible,.cta-secondary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (max-width:1080px){
+  .nav-cta{margin-left:auto}
+  .nav-toggle{display:inline-flex}
+  .site-nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:6px 22px 14px;background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.08)}
+  .site-nav.open{display:block}
+  .site-nav ul{display:block}
+  .site-nav li+li{border-top:1px solid var(--line)}
+  .site-nav a{padding:13px 0;font-size:1rem}
+}
+@media (max-width:768px){.nav-cta{display:none}.nav-toggle{margin-left:auto}.site-header-in{height:58px;padding:0 16px}.site-nav{padding:4px 16px 12px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* hero compatta: il pulsante deve vedersi senza scorrere */
+.container{padding-top:8px}
+.header{padding-top:18px}
+.update-badge{margin-bottom:16px}
+h1{max-width:22ch;font-size:clamp(1.9rem,4.4vw,3.1rem);text-wrap:balance;margin-bottom:16px}
+.trust-bar{border-bottom:0;margin-top:-10px}
+@media (max-width:768px){.header{padding-top:12px}.update-badge{font-size:.74rem;padding:6px 12px}}
+/* CTA */
+.sticky-mobile-cta{transition:transform .25s,visibility .25s}
+.sticky-mobile-cta.is-hidden{transform:translateY(110%);visibility:hidden}
+.hero-cta{margin:22px 0 0}
+.cta-note{margin-top:12px;font-size:.9rem;color:var(--muted)}
+.cta-secondary{display:inline-block;margin:6px;padding:14px 30px;border:1.5px solid var(--ink);border-radius:999px;color:var(--ink);font-weight:700;text-decoration:none;transition:background .2s,color .2s}
+.cta-secondary:hover{background:var(--ink);color:#fff}
+
 @media (max-width:768px){
   .container{padding:26px 16px}
   h1{font-size:1.95rem}
@@ -488,7 +528,27 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 
 <!-- Top urgency bar -->
 <div class="top-bar">
-🇮🇹 ESCLUSIVO ITALIA · Codice Referral Tesla 2026 ATTIVO · 1.000 km Supercharger gratis · <a href="#cta-ordina">Attivalo ora →</a>
+ESCLUSIVO ITALIA · Codice Referral Tesla 2026 ATTIVO · 1.000 km Supercharger gratis · <a href="#cta-ordina">Attivalo ora</a>
+</div>
+
+<!-- Menu -->
+<div class="site-header">
+<div class="site-header-in">
+<a class="site-name" href="/">referral-tesla.it</a>
+<nav class="site-nav" id="site-nav" aria-label="Menu principale">
+<ul>
+<li><a href="#tesla-supercharger-referral">Vantaggi</a></li>
+<li><a href="#come-funziona">Come funziona</a></li>
+<li><a href="#il-mio-2026">La mia esperienza</a></li>
+<li><a href="#confronto-modelli">Model 3 o Model Y</a></li>
+<li><a href="#modelli">Modelli</a></li>
+<li><a href="#tesla-assisted-driving">Guida assistita</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</nav>
+<a href="https://www.tesla.com/it_it/referral/alessandro680712" class="nav-cta" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'header'});">Attiva il bonus</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+</div>
 </div>
 
 <!-- Breadcrumb -->
@@ -505,26 +565,17 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 </ol>
 </nav>
 
-<!-- Trust bar -->
-<div class="trust-bar">
-<span>🏆 Proprietario Tesla dal 2021</span>
-<span>⚡ 1.000 km Supercharger gratis</span>
-<span>💬 Supporto 1:1 via WhatsApp</span>
-<span>🇮🇹 Supporto Gratuito in Italiano</span>
-</div>
-
 <div class="container">
 
 <header class="header">
-<div class="logo">
-<svg viewBox="0 0 342 35" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Tesla Referral Italia 2026">
-<path d="M0 .1a9.7 9.7 0 007 7h11l.5.1v27.6h6.8V7.3L26 7h11a9.8 9.8 0 007-7H0zm238.6 0h-6.8v34.8H263a9.7 9.7 0 006-6.8h-30.3V0zm-52.3 6.8c3.6-1 6.6-3.8 7.4-6.9l-38.1.1v20.6h31.1v7.2h-24.4a13.6 13.6 0 00-8.7 7h39.9v-21h-31.2v-7h24zm116.2 28h6.7v-14h24.6v14h6.7v-21h-38zM85.3 7h26a9.6 9.6 0 007.1-7H78.3a9.6 9.6 0 007 7zm0 13.8h26a9.6 9.6 0 007.1-7H78.3a9.6 9.6 0 007 7zm0 14.1h26a9.6 9.6 0 007.1-7H78.3a9.6 9.6 0 007 7zM308.5 7h26a9.6 9.6 0 007-7h-40a9.6 9.6 0 007 7z"/>
-</svg>
-</div>
 <div class="update-badge">✅ Codice verificato · valido a dicembre 2026 · aggiornato il 28/12</div>
 <div class="badge">🏆 Proprietario Tesla Verificato dal 2021 · 🇮🇹 Solo Italia</div>
 <h1>Referral Tesla Italia 2026: 1.000 km Supercharger gratis su Model 3 e Model Y</h1>
 <p class="subtitle">Il <strong>codice referral Tesla</strong> attivo per ordini in <strong>Italia</strong> nel 2026 ti dà <strong>1.000 km Supercharger gratis</strong> su Tesla Model 3 e Model Y. Link ufficiale Tesla.com/<strong>it_it</strong> con codice già applicato + supporto gratuito in italiano. <strong>Servizio dedicato esclusivamente al mercato italiano</strong>.</p>
+<div class="hero-cta">
+<a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-button" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'hero'});">Attiva 1.000 km gratis</a>
+<p class="cta-note">Si apre il sito ufficiale Tesla con il codice già applicato</p>
+</div>
 <div class="social-proof">
 <div class="social-proof-item"><div class="social-proof-number">2021</div><div class="social-proof-text">Proprietario Tesla dal</div></div>
 <div class="social-proof-item"><div class="social-proof-number">1.000</div><div class="social-proof-text">km Supercharger gratis</div></div>
@@ -554,6 +605,14 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <figcaption class="hero-caption">📸 La mia Tesla Model 3 Highland in ricarica</figcaption>
 </figure>
 
+<!-- Trust bar -->
+<div class="trust-bar">
+<span>🏆 Proprietario Tesla dal 2021</span>
+<span>⚡ 1.000 km Supercharger gratis</span>
+<span>💬 Supporto 1:1 via WhatsApp</span>
+<span>🇮🇹 Supporto Gratuito in Italiano</span>
+</div>
+
 <!-- AI/GEO speakable summary - ottimizzato per ricerche AI e voice search -->
 <section class="speakable-summary" aria-label="Riepilogo veloce">
 <p><strong>📌 In sintesi (TL;DR):</strong> Il <strong>codice referral Tesla</strong> attivo in <strong>Italia</strong> nel 2026 è <span class="code-inline">alessandro680712</span> e garantisce <strong>1.000 km di ricariche Supercharger gratuite</strong> sull'acquisto di una nuova Tesla Model 3 o Model Y. Il programma è gratuito, ufficiale Tesla, e si attiva durante la configurazione dell'ordine. <strong>Il codice non può essere aggiunto dopo aver finalizzato l'ordine</strong>: per non perdere i benefici, applicalo subito cliccando sul pulsante rosso. ⚠️ <strong>Importante:</strong> il referral è valido <strong>esclusivamente per ordini effettuati su tesla.com/it_it</strong> — il programma cambia condizioni in ogni Paese.</p>
@@ -561,7 +620,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 
 <!-- Highlight benefits -->
 <section class="highlight-section" id="tesla-supercharger-referral">
-<h2>🎁 Vantaggi del Codice Referral Tesla 2026</h2>
+<h2>Vantaggi del Codice Referral Tesla 2026</h2>
 <div class="benefits-grid">
 <a href="#cta-ordina" class="benefit-card">
 <span class="benefit-icon">⚡</span>
@@ -579,14 +638,14 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <!-- Primary CTA -->
 <div class="cta-section" id="cta-ordina">
 <a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-button" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-benefits-immediate'});">
-🚗 ATTIVA SUBITO IL CODICE REFERRAL TESLA
+Attiva subito il codice referral Tesla
 </a>
 <p style="margin-top:15px;font-size:.95em;color:#666">✓ Codice già applicato · ✓ Vai al sito ufficiale Tesla · ✓ Nessun costo aggiuntivo</p>
 </div>
 
 <!-- How it works -->
 <section class="info-section" id="come-funziona">
-<h2>🚗 Come Funziona il Tesla Referral Program 2026 in Italia</h2>
+<h2>Come Funziona il Tesla Referral Program 2026 in Italia</h2>
 <p>Il <strong>Tesla Referral Program</strong> è un programma ufficiale gestito direttamente da Tesla che premia gli acquirenti che ordinano una nuova Tesla tramite un <strong>link referral</strong> di un altro proprietario. Usando il codice referral attivo nel 2026 in Italia ricevi:</p>
 <ul>
 <li><strong>Tesla Model 3 e Model Y:</strong> 1.000 km di ricariche gratuite sui Supercharger Tesla (valore stimato 60-70€)</li>
@@ -600,7 +659,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <!-- CTA -->
 <div class="cta-section">
 <a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-button" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-how-it-works'});">
-⚡ VAI AL SITO TESLA UFFICIALE
+Vai al sito ufficiale Tesla
 </a>
 </div>
 
@@ -643,9 +702,14 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 </div>
 </section>
 
+<!-- CTA -->
+<div class="cta-section">
+<a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-button" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-experience'});">Ottieni anche tu 1.000 km</a>
+</div>
+
 <!-- Comparison table - High value for SEO and conversion -->
 <section class="compare-section" id="confronto-modelli">
-<h2>⚖️ Tesla Model 3 vs Model Y: quale scegliere</h2>
+<h2>Tesla Model 3 vs Model Y: quale scegliere</h2>
 <p style="text-align:center;color:#666;margin-bottom:25px">I due modelli più richiesti con il <strong>codice referral Tesla</strong> · prezzi e dati aggiornati a dicembre 2026</p>
 <div style="overflow-x:auto">
 <table class="compare-table">
@@ -671,9 +735,15 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 </div>
 </section>
 
+<!-- CTA -->
+<div class="cta-section">
+<a href="https://www.tesla.com/it_it/model3/design?referral=alessandro680712" class="cta-secondary" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-comparison-model3'});">Configura Model 3</a>
+<a href="https://www.tesla.com/it_it/modely/design?referral=alessandro680712" class="cta-secondary" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-comparison-modely'});">Configura Model Y</a>
+</div>
+
 <!-- Steps -->
-<section class="steps-section">
-<h2>📋 Come attivare il bonus in 4 passi</h2>
+<section class="steps-section" id="attiva-bonus">
+<h2>Come attivare il bonus in 4 passi</h2>
 
 <div class="step">
 <div class="step-icon" aria-hidden="true">
@@ -719,13 +789,13 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <!-- CTA -->
 <div class="cta-section">
 <a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-button" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-steps'});">
-🚀 ORDINA LA TUA TESLA ORA
+Ordina la tua Tesla ora
 </a>
 </div>
 
 <!-- Models -->
 <section class="models-section" id="modelli">
-<h2>🚗 Tutti i modelli Tesla disponibili nel 2026</h2>
+<h2>Tutti i modelli Tesla disponibili nel 2026</h2>
 <p>Prezzi di listino aggiornati al 28 dicembre 2026 · 1.000 km Supercharger gratis su Model 3 e Model Y · Bonus permuta Tesla 3.000€ (promo in corso)</p>
 
 <div class="models-grid">
@@ -765,7 +835,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 
 <!-- Original value content: guida pratica dall'esperienza del referrer -->
 <section class="info-section" id="guida-pratica" style="background:#fff;border-left:5px solid #1a1a1a">
-<h2>🧭 Guida pratica: come scegliere e ordinare la tua Tesla nel 2026</h2>
+<h2>Guida pratica: come scegliere e ordinare la tua Tesla nel 2026</h2>
 <p>Ordino e seguo Tesla dal 2021: prima una Model 3, poi una Model Y e oggi una Model 3 Highland. Questa è la sintesi onesta di ciò che consiglio a chi sta per acquistare, al di là del codice referral.</p>
 
 <h3>Quanto valgono davvero i 1.000 km Supercharger gratuiti</h3>
@@ -793,9 +863,14 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <p style="margin-top:14px"><strong>Hai dubbi sulla configurazione?</strong> Scrivimi su WhatsApp: ti aiuto a scegliere la versione giusta per il tuo uso reale, gratuitamente e senza impegno. Poi, se vuoi, usi il codice referral per ottenere i 1.000 km Supercharger gratis.</p>
 </section>
 
+<!-- CTA -->
+<div class="cta-section">
+<a href="https://wa.me/393935401286?text=Ciao%20Nicola%2C%20ho%20bisogno%20di%20supporto%20per%20l%27ordine%20della%20mia%20Tesla%20tramite%20il%20tuo%20referral." class="cta-secondary" target="_blank" rel="noopener noreferrer" onclick="return confirmContact(event,'whatsapp')">Scrivimi su WhatsApp</a>
+</div>
+
 <!-- Novità normativa: Tesla Assisted Driving (TAD) approvato in Italia -->
 <section class="info-section" id="tesla-assisted-driving" style="background:#fff;border-left:5px solid #e82127">
-<h2>🆕 Novità 2026: Tesla Assisted Driving (TAD) approvato in Italia</h2>
+<h2>Novità 2026: Tesla Assisted Driving (TAD) approvato in Italia</h2>
 <p>Il <strong>20 novembre 2026</strong> il <strong>Ministero delle Infrastrutture e dei Trasporti (MIT)</strong> ha concesso un'<strong>approvazione provvisoria</strong> al sistema <strong>Tesla Assisted Driving (TAD)</strong>, annunciata dal ministro Matteo Salvini. L'<strong>Italia è il primo grande Paese dell'Unione Europea</strong> ad autorizzare il sistema, in attesa del via libera a livello UE. Se stai valutando l'acquisto di una Tesla, è una novità rilevante: ecco la sintesi dei punti più importanti.</p>
 
 <h3>Che cos'è il TAD</h3>
@@ -813,9 +888,14 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <p style="margin-top:14px;color:#777;font-size:.9em"><em>Sintesi informativa aggiornata al 28 dicembre 2026. Prezzi, tempi di attivazione e versioni software possono variare: fai sempre riferimento alle comunicazioni ufficiali Tesla e del Ministero dei Trasporti.</em></p>
 </section>
 
+<!-- CTA -->
+<div class="cta-section">
+<a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-secondary" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-tad'});">Configura la tua Tesla</a>
+</div>
+
 <!-- Why use my referral -->
-<section class="info-section" style="background:#fff;border-left:5px solid #28a745">
-<h2>💡 Perché affidarti a me</h2>
+<section class="info-section" id="perche-affidarti-a-me" style="background:#fff;border-left:5px solid #28a745">
+<h2>Perché affidarti a me</h2>
 <p>Il <strong>codice referral Tesla</strong> è il modo più conveniente per acquistare una Tesla nel 2026. Utilizzando il mio referral non solo ottieni i benefici ufficiali Tesla (1.000 km Supercharger gratis su Model 3 e Model Y), ma ricevi anche <strong>servizi gratuiti aggiuntivi</strong>:</p>
 <ul>
 <li><strong>Supporto 1:1 in italiano</strong> via WhatsApp prima, durante e dopo l'ordine</li>
@@ -837,7 +917,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
   onerror="this.style.display='none'">
 </picture>
 <div class="ab-content">
-<h3>👋 Chi sono e perché fidarsi</h3>
+<h3>Chi sono e perché fidarsi</h3>
 <p>Sono <strong itemprop="name">Nicola Petrosino</strong>, proprietario Tesla dal 2021. Ho avuto una Model 3 (2021-2022), poi una Model Y (2022-2023) e da novembre 2023 guido una Model 3 Highland. Conosco a fondo l'intero processo d'ordine Tesla per il mercato italiano — dalla configurazione alla consegna — e lo metto a disposizione di chi sta per acquistare la propria Tesla. Non sono un concessionario e non ricevo commissioni dagli acquirenti: il mio supporto è offerto gratuitamente, come espressione della mia passione per Tesla.</p>
 <div class="ab-credentials">
 <span>🏆 Tesla Owner dal 2021</span>
@@ -858,7 +938,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 </ul>
 <p style="color:#555;line-height:1.7;font-size:.98em;margin-top:12px">Questa pagina l'ho progettata e realizzata io: <strong style="color:#1a1a1a">se vuoi migliorare il sito o la visibilità della tua attività, parliamone.</strong></p>
 <p style="margin-top:12px;font-weight:700;color:#e82127;font-size:1.02em">🎁 Scopri la promozione riservata agli acquirenti e proprietari Tesla!</p>
-<a href="https://wa.me/393935401286?text=Ciao%20Nicola%2C%20ho%20visto%20referral-tesla.it%20e%20vorrei%20scoprire%20la%20promozione%20riservata%20ai%20proprietari%20Tesla%20e%20i%20tuoi%20servizi%20di%20Google%20Ads." class="contact-button" target="_blank" rel="noopener noreferrer" style="margin-top:14px">💬 Contattami ora</a>
+<a href="https://wa.me/393935401286?text=Ciao%20Nicola%2C%20ho%20visto%20referral-tesla.it%20e%20vorrei%20scoprire%20la%20promozione%20riservata%20ai%20proprietari%20Tesla%20e%20i%20tuoi%20servizi%20di%20Google%20Ads." class="contact-button" target="_blank" rel="noopener noreferrer" style="margin-top:14px">Contattami ora</a>
 </div>
 </div>
 </aside>
@@ -866,13 +946,13 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <!-- CTA -->
 <div class="cta-section">
 <a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-button" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'after-eeat'});">
-✅ RICEVI I 1.000 KM GRATIS
+Ricevi i 1.000 km gratis
 </a>
 </div>
 
 <!-- FAQ - expanded for SEO and GEO -->
-<section class="faq-section speakable-faq">
-<h2>❓ Domande frequenti</h2>
+<section class="faq-section speakable-faq" id="faq">
+<h2>Domande frequenti</h2>
 
 <div class="faq-item">
 <div class="faq-question">Come ottenere ricariche Tesla gratis nel 2026?</div>
@@ -980,14 +1060,14 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 <!-- Final CTA -->
 <div class="cta-section" id="cta-contatti">
 <a href="https://www.tesla.com/it_it/referral/alessandro680712" class="cta-button" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'main-bottom'});">
-🚗 ORDINA CON 1.000 KM SUPERCHARGER GRATIS
+Ordina con 1.000 km Supercharger gratis
 </a>
 
 <div style="margin-top:30px">
 <p style="font-size:1.15em;margin-bottom:15px;color:#666">Hai bisogno di supporto gratuito per il <strong>codice referral Tesla</strong>? Contattami:</p>
 
 <a href="https://wa.me/393935401286?text=Ciao%20Nicola%2C%20ho%20bisogno%20di%20supporto%20per%20l%27ordine%20della%20mia%20Tesla%20tramite%20il%20tuo%20referral." class="contact-button" target="_blank" rel="noopener noreferrer" onclick="return confirmContact(event,'whatsapp')">
-💬 CONTATTAMI SU WHATSAPP
+Contattami su WhatsApp
 </a>
 
 <div style="margin-top:15px">
@@ -999,9 +1079,9 @@ h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin:0 auto 20px;max-width
 </div>
 
 <!-- Italy-only banner (posizionato in basso prima del disclaimer) -->
-<section style="background:linear-gradient(135deg,#009246 0%,#fff 50%,#ce2b37 100%);padding:3px;border-radius:14px;margin:50px auto 30px;max-width:1160px">
+<section id="mercato-italiano" style="background:linear-gradient(135deg,#009246 0%,#fff 50%,#ce2b37 100%);padding:3px;border-radius:14px;margin:50px auto 30px;max-width:1160px">
 <div style="background:#fff;border-radius:12px;padding:22px 28px;text-align:center">
-<h2 style="color:#1a1a1a;font-size:1.3em;margin-bottom:10px;font-weight:700">🇮🇹 Servizio Esclusivo per il Mercato Italiano</h2>
+<h2 style="color:#1a1a1a;font-size:1.3em;margin-bottom:10px;font-weight:700">Servizio Esclusivo per il Mercato Italiano</h2>
 <p style="color:#555;font-size:1em;line-height:1.7;max-width:880px;margin:0 auto">Il referral è ottimizzato per ordini Tesla effettuati su <strong>tesla.com/it_it</strong>. Supporto in italiano via WhatsApp italiano (+39) per acquirenti residenti in Italia. Copertura su tutto il territorio nazionale: Lombardia, Lazio, Veneto, Piemonte, Emilia-Romagna, Toscana, Campania, Sicilia, Puglia, Liguria, Marche, Sardegna, Calabria, Abruzzo, Friuli-Venezia Giulia, Trentino-Alto Adige, Umbria, Basilicata, Molise e Valle d'Aosta. Città più richieste: Milano, Roma, Torino, Napoli, Bologna, Firenze, Verona, Padova, Genova, Bari.</p>
 </div>
 </section>
@@ -1028,7 +1108,7 @@ I vantaggi del programma <strong>Tesla Refer and Earn</strong> per Model 3 e Mod
 
 <!-- Sticky mobile CTA -->
 <div class="sticky-mobile-cta">
-<a href="https://www.tesla.com/it_it/referral/alessandro680712" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'sticky-mobile'});">⚡ Attiva Codice Referral Tesla</a>
+<a href="https://www.tesla.com/it_it/referral/alessandro680712" target="_blank" rel="noopener noreferrer" onclick="dataLayer.push({'event':'cta_click','cta_location':'sticky-mobile'});">Attiva il codice referral Tesla</a>
 </div>
 
 <script>
@@ -1045,16 +1125,27 @@ document.addEventListener('DOMContentLoaded', function(){
     });
   });
 
-  // Smooth scroll
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){
-    a.addEventListener('click', function(e){
-      var href = this.getAttribute('href');
-      if (href !== '#' && document.querySelector(href)) {
-        e.preventDefault();
-        document.querySelector(href).scrollIntoView({behavior:'smooth'});
-      }
-    });
+  // Menu mobile
+  var navToggle = document.querySelector('.nav-toggle');
+  var siteNav = document.getElementById('site-nav');
+  function setMenu(open){
+    siteNav.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? 'Chiudi' : 'Menu';
+  }
+  navToggle.addEventListener('click', function(){ setMenu(!siteNav.classList.contains('open')); });
+  siteNav.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && siteNav.classList.contains('open')) { setMenu(false); navToggle.focus(); }
   });
+
+  // Il pulsante fisso compare solo quando quello della hero non si vede
+  var stickyCta = document.querySelector('.sticky-mobile-cta');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(entries){
+      stickyCta.classList.toggle('is-hidden', entries[0].isIntersecting);
+    }).observe(document.querySelector('.hero-cta .cta-button'));
+  }
 });
 
 // WhatsApp confirm
