@@ -486,8 +486,7 @@ h1 span{display:block}
 .breadcrumb li:not(:last-child)::after{content:"/";margin-left:8px;color:#A1A1A6}
 .breadcrumb a{text-decoration:none}
 /* ---------- pulsante fisso (telefono) ---------- */
-.sticky-mobile-cta{display:none;position:fixed;inset:auto 0 0;z-index:99;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid rgba(0,0,0,.08);transition:transform .3s var(--ease),visibility .3s}
-.sticky-mobile-cta.is-hidden{transform:translateY(110%);visibility:hidden}
+.sticky-mobile-cta{display:none;position:fixed;inset:auto 0 0;z-index:99;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid rgba(0,0,0,.08)}
 .sticky-mobile-cta a{display:block;padding:13px;border-radius:999px;background:var(--red);color:#fff;text-align:center;font-weight:500;text-decoration:none}
 /* ---------- le due misure si riempiono entrando nello schermo ---------- */
 @supports (animation-timeline:view()){
@@ -1084,17 +1083,6 @@ document.addEventListener('DOMContentLoaded', function(){
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && siteNav.classList.contains('open')) { setMenu(false); navToggle.focus(); }
   });
-
-  // Il pulsante fisso si nasconde quando se ne vede gia' un altro
-  var stickyCta = document.querySelector('.sticky-mobile-cta');
-  if ('IntersectionObserver' in window) {
-    var visibleCtas = new Set();
-    var ctaObserver = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ visibleCtas[e.isIntersecting ? 'add' : 'delete'](e.target); });
-      stickyCta.classList.toggle('is-hidden', visibleCtas.size > 0);
-    });
-    document.querySelectorAll('.cta-button, .model-cta-button').forEach(function(b){ ctaObserver.observe(b); });
-  }
 });
 
 // WhatsApp confirm
