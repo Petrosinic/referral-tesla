@@ -46,7 +46,7 @@ Prezzi di listino Tesla, IVA inclusa. Si aggiungono spese di immatricolazione e 
 - Tesla Model Y Performance: da 62.990 € (580 km WLTP, 250 km/h, 0-100 in 3,5s, 243 km in 15 min)
 
 - Display centrale da 16"; schermo posteriore da 8" sulle versioni Premium
-- Spazio di carico totale: Model 3 682 litri, Model Y 2.118 litri
+- Spazio di carico totale (versioni Trazione Posteriore): Model 3 682 litri, Model Y 2.118 litri
 
 ### Promozioni Tesla attive (gennaio 2027)
 
@@ -124,7 +124,7 @@ I crediti vengono accreditati automaticamente sul tuo account Tesla pochi giorni
 Sì: il referral (1.000 km di ricariche), il bonus permuta di 2.980 € (solo sulla Model Y Trazione Posteriore: non vale per Model 3 né per le Model Y Premium e Performance), finanziamento e leasing a tasso promozionale sulle versioni a trazione posteriore e 1 mese di prova del Tesla Assisted Driving. Date e condizioni sono nella sezione sui modelli; le offerte cambiano spesso, verifica su tesla.com/it_it prima di ordinare.
 
 **Meglio Model 3 o Model Y con il Tesla Referral?**
-Entrambe ottengono i 1.000 km. Da proprietario di tutte e due: la Model 3 è una berlina più sportiva, consuma meno e costa meno (da 36.990 €); la Model Y è un SUV più alto e comodo, con molto più spazio (2.118 litri di carico totale contro 682). Per famiglia e viaggi: Model Y. Per dinamica e consumi: Model 3.
+Entrambe ottengono i 1.000 km. Da proprietario di tutte e due: la Model 3 è una berlina più sportiva, consuma meno e costa meno (da 36.990 €); la Model Y è un SUV più alto e comodo, con molto più spazio (2.118 litri di carico totale contro 682, dati delle versioni Trazione Posteriore). Per famiglia e viaggi: Model Y. Per dinamica e consumi: Model 3.
 
 **La mia Tesla avrà la guida assistita in città con il nuovo TAD?**
 Sì. Con il Tesla Assisted Driving (TAD), approvato in via provvisoria in Italia il 20 novembre 2026, la guida assistita arriva anche in città (incroci, semafori, rotonde, svolte). È un sistema di livello 2, quindi guida assistita e non autonoma: resti sempre attento e responsabile. Si paga in abbonamento, 99 €/mese dopo 1 mese di prova, e richiede l'Hardware 4, presente sulle Model 3 e Model Y nuove.
