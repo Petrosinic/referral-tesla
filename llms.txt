@@ -22,14 +22,23 @@
 
 ## Prezzi e specifiche Tesla Italia (gennaio 2027)
 
-- Tesla Model 3 Trazione Posteriore: da 36.990 € (572 km WLTP, 0-100 in 6,2s, 201 km/h)
-- Tesla Model 3 Premium Long Range RWD: da 42.690 € (750 km WLTP, 0-100 in 5,2s)
-- Tesla Model 3 Premium Long Range AWD: da 48.790 € (trazione integrale)
-- Tesla Model 3 Performance: da 57.490 € (600 km WLTP, 262 km/h, 0-100 in 3,1s)
-- Tesla Model Y Trazione Posteriore: da 40.990 € (525 km WLTP, 0-100 in 7,2s, 201 km/h)
-- Tesla Model Y Premium Long Range RWD: da 50.990 € (603 km WLTP, 0-100 in 5,6s)
-- Tesla Model Y Premium Long Range AWD: da 53.990 € (trazione integrale, anche 7 posti)
-- Tesla Model Y Performance: da 62.990 € (580 km WLTP, 250 km/h, 0-100 in 3,5s)
+Prezzi come su tesla.com: IVA, spese di immatricolazione e consegna (980 €) e contributo PFU inclusi. Si aggiunge l'Imposta Provinciale di Trascrizione, che varia per provincia.
+
+- Tesla Model 3 Trazione Posteriore: da 37.976 € (572 km WLTP, 0-100 in 6,2s, 201 km/h, 286 km in 15 min)
+- Tesla Model 3 Premium Long Range RWD: da 43.676 € (750 km WLTP, 0-100 in 5,2s, 311 km in 15 min)
+- Tesla Model 3 Premium Long Range AWD: da 49.776 € (660 km WLTP, 0-100 in 4,0s, 275 km in 15 min)
+- Tesla Model 3 Performance: da 58.476 € (600 km WLTP, 460 CV, 262 km/h, 0-100 in 3,1s, 243 km in 15 min)
+- Tesla Model Y Trazione Posteriore: da 41.976 € (525 km WLTP, 0-100 in 7,2s, 201 km/h, 254 km in 15 min)
+- Tesla Model Y Premium Long Range RWD: da 51.976 € (603 km WLTP, 0-100 in 5,6s, 257 km in 15 min)
+- Tesla Model Y Premium Long Range AWD: da 54.976 € (622 km WLTP, 0-100 in 4,6s, 267 km in 15 min, 5 o 7 posti)
+- Tesla Model Y Performance: da 63.976 € (580 km WLTP, 250 km/h, 0-100 in 3,5s, 243 km in 15 min)
+
+## Promozioni Tesla attive (gennaio 2027)
+
+- Referral: 1.000 km di ricariche Supercharger gratuite su Model 3 e Model Y.
+- Bonus permuta Model Y: 2.980 € di sconto sulla Trazione Posteriore se dai in permuta la tua auto. Ordini dal 1° ottobre 2026 con consegna entro il 31 marzo 2027; esclusi usato, leasing operativo e ordini aziendali.
+- Finanziamento e leasing: tassi promozionali sulle versioni a trazione posteriore. Le campagne hanno scadenze brevi e non si sommano ad altri sconti, come il bonus permuta: controlla date e condizioni sul configuratore.
+- Tesla Assisted Driving: 1 mese di prova sulle auto nuove, poi 99 €/mese.
 
 ## Come si attiva il codice referral
 

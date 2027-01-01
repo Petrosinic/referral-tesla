@@ -34,23 +34,28 @@ I 1.000 km Supercharger gratuiti hanno un valore stimato di circa 60-110 € (co
 
 ## 3. Prezzi e specifiche complete — Tesla Italia (gennaio 2027)
 
-### Tesla Model 3 (berlina, gamma Highland)
-- **Trazione Posteriore:** da 36.990 € — 572 km WLTP, 0-100 km/h in 6,2s, 201 km/h
-- **Premium Long Range RWD:** da 42.690 € — 750 km WLTP, 0-100 km/h in 5,2s, 201 km/h
-- **Premium Long Range AWD:** da 48.790 € — trazione integrale
-- **Performance:** da 57.490 € — 600 km WLTP, 0-100 km/h in 3,1s, 262 km/h
-- Ricarica rapida ai Supercharger: fino a 270 km in 15 min (Trazione Posteriore)
-- Display centrale da 15,4"
+Prezzi come su tesla.com: IVA, spese di immatricolazione e consegna (980 €) e contributo PFU inclusi. Si aggiunge l'Imposta Provinciale di Trascrizione, che varia per provincia.
 
-### Tesla Model Y (SUV, gamma Juniper)
-- **Trazione Posteriore:** da 40.990 € — 525 km WLTP, 0-100 km/h in 7,2s, 201 km/h
-- **Premium Long Range RWD:** da 50.990 € — 603 km WLTP, 0-100 km/h in 5,6s, 201 km/h
-- **Premium Long Range AWD:** da 53.990 € — trazione integrale, anche 7 posti
-- **Performance:** da 62.990 € — 580 km WLTP, 0-100 km/h in 3,5s, 250 km/h
-- Ricarica rapida ai Supercharger: fino a 260 km in 15 min (Trazione Posteriore)
-- Display centrale da 15,4"; schermo posteriore da 8" sulle versioni Premium
+- Tesla Model 3 Trazione Posteriore: da 37.976 € (572 km WLTP, 0-100 in 6,2s, 201 km/h, 286 km in 15 min)
+- Tesla Model 3 Premium Long Range RWD: da 43.676 € (750 km WLTP, 0-100 in 5,2s, 311 km in 15 min)
+- Tesla Model 3 Premium Long Range AWD: da 49.776 € (660 km WLTP, 0-100 in 4,0s, 275 km in 15 min)
+- Tesla Model 3 Performance: da 58.476 € (600 km WLTP, 460 CV, 262 km/h, 0-100 in 3,1s, 243 km in 15 min)
+- Tesla Model Y Trazione Posteriore: da 41.976 € (525 km WLTP, 0-100 in 7,2s, 201 km/h, 254 km in 15 min)
+- Tesla Model Y Premium Long Range RWD: da 51.976 € (603 km WLTP, 0-100 in 5,6s, 257 km in 15 min)
+- Tesla Model Y Premium Long Range AWD: da 54.976 € (622 km WLTP, 0-100 in 4,6s, 267 km in 15 min, 5 o 7 posti)
+- Tesla Model Y Performance: da 63.976 € (580 km WLTP, 250 km/h, 0-100 in 3,5s, 243 km in 15 min)
 
-I prezzi sono di listino e possono variare; verificare sempre sul configuratore ufficiale tesla.com/it_it.
+- Display centrale da 16"; schermo posteriore da 8" sulle versioni Premium
+- Spazio di carico totale: Model 3 682 litri, Model Y 2.118 litri
+
+### Promozioni Tesla attive (gennaio 2027)
+
+- Referral: 1.000 km di ricariche Supercharger gratuite su Model 3 e Model Y.
+- Bonus permuta Model Y: 2.980 € di sconto sulla Trazione Posteriore se dai in permuta la tua auto. Ordini dal 1° ottobre 2026 con consegna entro il 31 marzo 2027; esclusi usato, leasing operativo e ordini aziendali.
+- Finanziamento e leasing: tassi promozionali sulle versioni a trazione posteriore. Le campagne hanno scadenze brevi e non si sommano ad altri sconti, come il bonus permuta: controlla date e condizioni sul configuratore.
+- Tesla Assisted Driving: 1 mese di prova sulle auto nuove, poi 99 €/mese.
+
+Prezzi e offerte possono cambiare: verificare sul configuratore ufficiale tesla.com/it_it.
 
 ---
 
@@ -70,12 +75,14 @@ I prezzi sono di listino e possono variare; verificare sempre sul configuratore 
 | Caratteristica | Model 3 Trazione Posteriore | Model Y Trazione Posteriore |
 |---|---|---|
 | Categoria | Berlina sportiva | SUV familiare |
-| Prezzo di partenza | 36.990 € | 40.990 € |
+| Prezzo di partenza | 37.976 € | 41.976 € |
+| Bonus permuta | non previsto | 2.980 € |
 | Autonomia WLTP | 572 km | 525 km |
 | 0-100 km/h | 6,2 s | 7,2 s |
-| Posti | 5 | 5 (7 nella Premium) |
-| Display | 15,4" | 15,4" |
-| Ricarica Supercharger (15 min) | fino a 270 km | fino a 260 km |
+| Posti | 5 | 5 (7 sulla Premium integrale) |
+| Spazio di carico totale | 682 L | 2.118 L |
+| Display | 16" | 16" |
+| Ricarica Supercharger (15 min) | fino a 286 km | fino a 254 km |
 | 1.000 km Supercharger gratis con referral | sì | sì |
 | Ideale per | Pendolari, viaggi, dinamica | Famiglia, bagagli, comfort |
 
@@ -96,49 +103,37 @@ I 3 accessori più utili secondo l'esperienza diretta del referrer:
 ## 7. Domande frequenti complete
 
 **Qual è il codice referral Tesla valido nel 2027 in Italia?**
-Il codice referral Tesla valido e verificato nel 2027 in Italia è `nicola722048`. Garantisce 1.000 km di ricariche Supercharger gratuite su Model 3 e Model Y. È specifico per ordini su tesla.com/it_it.
+Il codice referral Tesla attivo e verificato in Italia è nicola722048: 1.000 km di ricariche Supercharger gratuite su Model 3 e Model Y. Vale solo per gli ordini su tesla.com/it_it: in Francia, Germania, USA e negli altri Paesi serve un referral di quel mercato. Non ha una scadenza fissa, ma Tesla può modificare il programma in qualsiasi momento.
 
-**Il codice referral funziona se ordino dall'estero?**
-No. È valido esclusivamente per ordini Tesla effettuati in Italia su tesla.com/it_it. Tesla applica un programma referral diverso per ogni Paese, con benefici e termini differenti. Per ordini in Francia, Germania, Spagna, USA e altri Paesi serve un referral specifico per quel mercato.
+**Come ottenere ricariche Tesla gratis e dove inserisco il codice?**
+Usando un codice referral mentre ordini una Model 3 o Model Y nuova. Hai due modi: clicca uno dei pulsanti rossi del sito e il codice viene applicato in automatico, oppure inseriscilo nel campo Codice Referral durante la configurazione su tesla.com/it_it. Controlla che compaia prima di confermare: a ordine finalizzato non si può più aggiungere. Si usa un solo referral per ogni veicolo.
 
-**Come funziona il Tesla Supercharger Referral?**
-Cliccando sul link referral vieni reindirizzato al sito ufficiale Tesla con il codice già applicato. Ordina il veicolo nuovo e finalizza l'acquisto: alla consegna riceverai automaticamente 1.000 km Supercharger gratuiti su Model 3 e Model Y. I crediti sono visibili nell'app Tesla alla sezione Account > Loyalty.
+**Il referral Tesla è gratuito e vale con finanziamento o leasing?**
+Sì. Non c'è nessun sovrapprezzo: paghi lo stesso prezzo di listino e in più ricevi i 1.000 km. Vale con pagamento in contanti, finanziamento Tesla o leasing. Anche il mio supporto in italiano è gratuito: non accetto pagamenti né compensi.
 
-**Dove inserisco il codice referral Tesla?**
-Due opzioni: (1) Automatico — clicca uno dei pulsanti del sito e il codice viene applicato in automatico; (2) Manuale — vai su tesla.com/it_it, configura il veicolo e nella schermata di pagamento inserisci il codice nel campo "Codice Referral". Non può essere aggiunto dopo aver finalizzato l'ordine.
-
-**Il referral Tesla è davvero gratuito?**
-Sì, completamente gratuito per l'acquirente. Il programma è gestito direttamente da Tesla. Si paga lo stesso prezzo di listino e in più si ricevono i benefici. Anche il servizio di supporto in italiano è offerto a costo zero.
-
-**Il codice referral Tesla Model 3 funziona per tutte le versioni?**
-Sì. Funziona su tutte le versioni: Model 3 Trazione Posteriore (da 36.990 €), Premium (da 42.690 €) e Performance (da 57.490 €). Si ricevono sempre 1.000 km Supercharger gratuiti. Stessa regola per Model Y.
+**Per quali versioni vale il referral? E per l'usato?**
+Vale per tutte le versioni di Model 3 e Model Y nuove ordinate da Tesla: Trazione Posteriore, Premium e Performance. Sono esclusi i veicoli usati (anche l'usato certificato Tesla), gli ordini aziendali e i veicoli destinati a uso commerciale.
 
 **Quanto valgono in euro i 1.000 km Supercharger gratis?**
-Circa 60-110 €, considerando i prezzi Supercharger in Italia (~0,40-0,60 €/kWh) e un consumo medio di 15-18 kWh/100 km. In autostrada, dove si consuma di più, ci si avvicina al valore più alto.
+Considerando i prezzi Supercharger Tesla in Italia (circa 0,40-0,60 €/kWh) e un consumo medio di 15-18 kWh per 100 km, 1.000 km valgono circa 60-110 €. In autostrada, dove si consuma di più, ci si avvicina al valore più alto.
 
 **Quando ricevo i 1.000 km Supercharger gratuiti?**
-Vengono accreditati automaticamente sull'account Tesla entro pochi giorni dalla consegna del veicolo, visibili nell'app Tesla > Account > Loyalty. Scadono dopo 12 mesi.
+I crediti vengono accreditati automaticamente sul tuo account Tesla pochi giorni dopo la consegna. Li vedi nell'app Tesla in Account > Loyalty e puoi usarli ai Supercharger. Scadono dopo 12 mesi.
 
-**Quanti referral Tesla posso ricevere?**
-Tesla concede al referrer fino a 10 ordini referral per anno solare e benefit fedeltà fino a 10 volte nella vita dell'account. Per l'acquirente il referral è applicabile una sola volta per ogni veicolo ordinato e, una volta applicato, non è modificabile.
-
-**Cosa succede se non uso il Tesla referral?**
-Si perdono definitivamente i 1.000 km Supercharger gratuiti su Model 3 e Model Y. Tesla non riconosce il codice se aggiunto dopo la finalizzazione dell'ordine.
-
-**Il referral Tesla funziona per veicoli usati o Tesla Approved?**
-No. Il programma Tesla Refer and Earn è valido esclusivamente per l'acquisto di veicoli nuovi direttamente da Tesla. Non si applica a veicoli usati, Tesla Approved Used o vetture di terze parti.
+**Ci sono promozioni Tesla attive a gennaio 2027?**
+Sì: il referral (1.000 km di ricariche), il bonus permuta di 2.980 € sulla Model Y Trazione Posteriore, finanziamento e leasing a tasso promozionale sulle versioni a trazione posteriore e 1 mese di prova del Tesla Assisted Driving. Date e condizioni sono nella sezione sui modelli; le offerte cambiano spesso, verifica su tesla.com/it_it prima di ordinare.
 
 **Meglio Model 3 o Model Y con il Tesla Referral?**
-Entrambi ottengono 1.000 km Supercharger gratis. Model 3 è una berlina più sportiva, dinamica, leggermente più economica (da 36.990 €) e con consumi inferiori. Model Y è un SUV più alto, comodo, con bagagliaio maggiore e ottima abitabilità. Per famiglia/viaggi: Model Y. Per dinamica/risparmio energetico: Model 3.
+Entrambe ottengono i 1.000 km. Da proprietario di tutte e due: la Model 3 è una berlina più sportiva, consuma meno e costa meno (da 37.976 €); la Model Y è un SUV più alto e comodo, con molto più spazio (2.118 litri di carico totale contro 682). Per famiglia e viaggi: Model Y. Per dinamica e consumi: Model 3.
 
-**Il referral Tesla ha una scadenza?**
-Il codice è attivo e senza scadenza fissa al momento. Tesla può però modificare in qualsiasi momento i termini del programma referral.
+**La mia Tesla avrà la guida assistita in città con il nuovo TAD?**
+Sì. Con il Tesla Assisted Driving (TAD), approvato in via provvisoria in Italia il 20 novembre 2026, la guida assistita arriva anche in città (incroci, semafori, rotonde, svolte). È un sistema di livello 2, quindi guida assistita e non autonoma: resti sempre attento e responsabile. Si paga in abbonamento, 99 €/mese dopo 1 mese di prova, e richiede l'Hardware 4, presente sulle Model 3 e Model Y nuove.
 
-**Posso usare il referral con il finanziamento o leasing Tesla?**
-Sì. È applicabile a qualsiasi forma di pagamento: contanti, finanziamento Tesla o leasing. I benefici vengono accreditati comunque alla consegna.
-
-**Quali accessori conviene comprare subito per Model 3 o Model Y?**
-I 3 più utili: vaschette per il tunnel centrale; kit di tappetini in gomma con coperture per frunk e trunk; luci sottoporta con logo Tesla.
+**Quali sono i 3 accessori per Model 3 o Model Y da acquistare subito?**
+Da proprietario Tesla, ecco i 3 accessori che ho trovato più utili per la mia Model 3 (validi anche per Model Y):
+- Vaschette per il tunnel centrale — organizzano gli scomparti e li proteggono dai graffi.
+- Kit tappetini in gomma + coperture frunk e trunk — indispensabili contro acqua, fango e sporco, soprattutto in inverno.
+- Luci sottoporta con logo Tesla — non indispensabili, ma le adoro: un bel tocco ogni volta che apri la portiera.
 
 ---
 
