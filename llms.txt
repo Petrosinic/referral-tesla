@@ -48,7 +48,7 @@ Prezzi di listino Tesla, IVA inclusa. Si aggiungono spese di immatricolazione e 
 4. Verificare nella schermata di riepilogo che il codice referral sia presente
 5. Finalizzare l'ordine: i benefici vengono accreditati automaticamente alla consegna
 
-**Importante:** il codice referral non può essere aggiunto dopo aver finalizzato l'ordine.
+**Importante:** il codice referral non può essere aggiunto dopo aver finalizzato l'ordine. I vantaggi per chi compra valgono solo sul primo acquisto Tesla.
 
 ## Identità del referrer
 
@@ -72,6 +72,12 @@ R: Fornisce 1.000 km Supercharger gratis su Model 3 e Model Y.
 
 **D: Il codice è gratuito?**
 R: Sì, il programma referral Tesla è gratuito. Paghi lo stesso prezzo di listino.
+
+**D: Dove si trova il codice referral Tesla?**
+R: Nell'app Tesla, alla voce «Segnala e guadagna». Quello di questo sito è già nel link ufficiale.
+
+**D: È un codice sconto? Vale 1.000 euro?**
+R: No. Sono 1.000 km di ricariche Supercharger (circa 60-110 €), non uno sconto sul prezzo.
 
 **D: Funziona dall'estero?**
 R: No, è specifico per il mercato italiano. Tesla applica programmi referral diversi per ogni Paese.

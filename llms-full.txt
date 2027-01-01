@@ -17,7 +17,9 @@
 - **Costo per l'acquirente:** 0 € (programma ufficiale Tesla, gratuito)
 - **Validità:** solo per ordini effettuati in Italia su tesla.com/it_it
 
-Il codice non può essere aggiunto dopo aver finalizzato l'ordine: va applicato durante la configurazione, prima della conferma d'acquisto.
+Il codice non può essere aggiunto dopo aver finalizzato l'ordine: va applicato dal link, prima della conferma d'acquisto.
+
+I vantaggi per chi compra valgono solo sul primo acquisto: non deve aver mai posseduto un prodotto Tesla idoneo.
 
 ---
 
@@ -105,11 +107,17 @@ I 3 accessori più utili secondo l'esperienza diretta del referrer:
 **Qual è il codice referral Tesla valido nel 2027 in Italia?**
 Il codice referral Tesla attivo e verificato in Italia è nicola722048: 1.000 km di ricariche Supercharger gratuite su Model 3 e Model Y. Vale solo per gli ordini su tesla.com/it_it: in Francia, Germania, USA e negli altri Paesi serve un referral di quel mercato. Non ha una scadenza fissa, ma Tesla può modificare il programma in qualsiasi momento.
 
-**Come ottenere ricariche Tesla gratis e dove inserisco il codice?**
-Usando un codice referral mentre ordini una Model 3 o Model Y nuova. Hai due modi: clicca uno dei pulsanti rossi del sito e il codice viene applicato in automatico, oppure inseriscilo nel campo Codice Referral durante la configurazione su tesla.com/it_it. Controlla che compaia prima di confermare: a ordine finalizzato non si può più aggiungere. Si usa un solo referral per ogni veicolo.
+**Codice referral Tesla: dove si trova e dove si inserisce?**
+Ogni proprietario lo trova nell'app Tesla, nel menu alla voce «Segnala e guadagna», e lo condivide come link. Il mio è già nel link dei pulsanti del sito: non devi copiare né inserire nulla.
+
+**Come ottenere ricariche Tesla gratis con il referral?**
+Ordinando una Model 3 o Model Y nuova da un link referral: clicca uno dei pulsanti rossi del sito e si apre il sito Tesla con il codice già applicato. Va usato prima di ordinare: a ordine finalizzato non si può più aggiungere. Si usa un solo referral per ogni veicolo.
 
 **Il referral Tesla è gratuito e vale con finanziamento o leasing?**
 Sì. Non c'è nessun sovrapprezzo: paghi lo stesso prezzo di listino e in più ricevi i 1.000 km. Vale con pagamento in contanti, finanziamento Tesla o leasing. Anche il mio supporto in italiano è gratuito: non accetto pagamenti né compensi.
+
+**Il referral Tesla è un codice sconto? Vale 1.000 euro?**
+No. Non riduce il prezzo e non sono 1.000 euro: sono 1.000 km di ricariche Supercharger, circa 60-110 €. A gennaio 2027 lo sconto sul prezzo è il bonus permuta di 2.980 €, solo sulla Model Y Trazione Posteriore.
 
 **Per quali versioni vale il referral? E per l'usato?**
 Vale per tutte le versioni di Model 3 e Model Y nuove ordinate da Tesla: Trazione Posteriore, Premium e Performance. Sono esclusi i veicoli usati (anche l'usato certificato Tesla), gli ordini aziendali e i veicoli destinati a uso commerciale.
@@ -145,7 +153,7 @@ Da proprietario Tesla, ecco i 3 accessori che ho trovato più utili per la mia M
 - **Ruolo:** non è un concessionario e non riceve commissioni dagli acquirenti; il supporto è offerto gratuitamente per passione personale verso Tesla
 - **Contatto WhatsApp (italiano):** +39 393 540 1286
 - **Email:** nicola.experiax8@gmail.com
-- **Copertura:** tutto il territorio italiano (tutte le 20 regioni)
+- **Copertura:** ordini in Italia su tesla.com/it_it
 
 ---
 
