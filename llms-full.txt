@@ -34,16 +34,16 @@ I 1.000 km Supercharger gratuiti hanno un valore stimato di circa 60-110 € (co
 
 ## 3. Prezzi e specifiche complete — Tesla Italia (gennaio 2027)
 
-Prezzi come su tesla.com: IVA, spese di immatricolazione e consegna (980 €) e contributo PFU inclusi. Si aggiunge l'Imposta Provinciale di Trascrizione, che varia per provincia.
+Prezzi di listino Tesla, IVA inclusa. Si aggiungono spese di immatricolazione e consegna (980 €), contributo PFU e Imposta Provinciale di Trascrizione, che varia per provincia: per questo tesla.com può mostrare cifre più alte.
 
-- Tesla Model 3 Trazione Posteriore: da 37.976 € (572 km WLTP, 0-100 in 6,2s, 201 km/h, 286 km in 15 min)
-- Tesla Model 3 Premium Long Range RWD: da 43.676 € (750 km WLTP, 0-100 in 5,2s, 311 km in 15 min)
-- Tesla Model 3 Premium Long Range AWD: da 49.776 € (660 km WLTP, 0-100 in 4,0s, 275 km in 15 min)
-- Tesla Model 3 Performance: da 58.476 € (600 km WLTP, 460 CV, 262 km/h, 0-100 in 3,1s, 243 km in 15 min)
-- Tesla Model Y Trazione Posteriore: da 41.976 € (525 km WLTP, 0-100 in 7,2s, 201 km/h, 254 km in 15 min)
-- Tesla Model Y Premium Long Range RWD: da 51.976 € (603 km WLTP, 0-100 in 5,6s, 257 km in 15 min)
-- Tesla Model Y Premium Long Range AWD: da 54.976 € (622 km WLTP, 0-100 in 4,6s, 267 km in 15 min, 5 o 7 posti)
-- Tesla Model Y Performance: da 63.976 € (580 km WLTP, 250 km/h, 0-100 in 3,5s, 243 km in 15 min)
+- Tesla Model 3 Trazione Posteriore: da 36.990 € (572 km WLTP, 0-100 in 6,2s, 201 km/h, 286 km in 15 min)
+- Tesla Model 3 Premium Long Range RWD: da 42.690 € (750 km WLTP, 0-100 in 5,2s, 311 km in 15 min)
+- Tesla Model 3 Premium Long Range AWD: da 48.790 € (660 km WLTP, 0-100 in 4,0s, 275 km in 15 min)
+- Tesla Model 3 Performance: da 57.490 € (600 km WLTP, 460 CV, 262 km/h, 0-100 in 3,1s, 243 km in 15 min)
+- Tesla Model Y Trazione Posteriore: da 40.990 € (525 km WLTP, 0-100 in 7,2s, 201 km/h, 254 km in 15 min)
+- Tesla Model Y Premium Long Range RWD: da 50.990 € (603 km WLTP, 0-100 in 5,6s, 257 km in 15 min)
+- Tesla Model Y Premium Long Range AWD: da 53.990 € (622 km WLTP, 0-100 in 4,6s, 267 km in 15 min, 5 o 7 posti)
+- Tesla Model Y Performance: da 62.990 € (580 km WLTP, 250 km/h, 0-100 in 3,5s, 243 km in 15 min)
 
 - Display centrale da 16"; schermo posteriore da 8" sulle versioni Premium
 - Spazio di carico totale: Model 3 682 litri, Model Y 2.118 litri
@@ -51,7 +51,7 @@ Prezzi come su tesla.com: IVA, spese di immatricolazione e consegna (980 €) e 
 ### Promozioni Tesla attive (gennaio 2027)
 
 - Referral: 1.000 km di ricariche Supercharger gratuite su Model 3 e Model Y.
-- Bonus permuta Model Y: 2.980 € di sconto sulla Trazione Posteriore se dai in permuta la tua auto. Ordini dal 1° ottobre 2026 con consegna entro il 31 marzo 2027; esclusi usato, leasing operativo e ordini aziendali.
+- Bonus permuta, solo Model Y Trazione Posteriore: 2.980 € di sconto se dai in permuta la tua auto. Non vale per Model 3, né per Model Y Premium e Performance. Ordini dal 1° ottobre 2026 con consegna entro il 31 marzo 2027; esclusi usato, leasing operativo e ordini aziendali.
 - Finanziamento e leasing: tassi promozionali sulle versioni a trazione posteriore. Le campagne hanno scadenze brevi e non si sommano ad altri sconti, come il bonus permuta: controlla date e condizioni sul configuratore.
 - Tesla Assisted Driving: 1 mese di prova sulle auto nuove, poi 99 €/mese.
 
@@ -75,8 +75,8 @@ Prezzi e offerte possono cambiare: verificare sul configuratore ufficiale tesla.
 | Caratteristica | Model 3 Trazione Posteriore | Model Y Trazione Posteriore |
 |---|---|---|
 | Categoria | Berlina sportiva | SUV familiare |
-| Prezzo di partenza | 37.976 € | 41.976 € |
-| Bonus permuta | non previsto | 2.980 € |
+| Prezzo di partenza | 36.990 € | 40.990 € |
+| Bonus permuta | non previsto | 2.980 € (solo Trazione Posteriore) |
 | Autonomia WLTP | 572 km | 525 km |
 | 0-100 km/h | 6,2 s | 7,2 s |
 | Posti | 5 | 5 (7 sulla Premium integrale) |
@@ -121,10 +121,10 @@ Considerando i prezzi Supercharger Tesla in Italia (circa 0,40-0,60 €/kWh) e u
 I crediti vengono accreditati automaticamente sul tuo account Tesla pochi giorni dopo la consegna. Li vedi nell'app Tesla in Account > Loyalty e puoi usarli ai Supercharger. Scadono dopo 12 mesi.
 
 **Ci sono promozioni Tesla attive a gennaio 2027?**
-Sì: il referral (1.000 km di ricariche), il bonus permuta di 2.980 € sulla Model Y Trazione Posteriore, finanziamento e leasing a tasso promozionale sulle versioni a trazione posteriore e 1 mese di prova del Tesla Assisted Driving. Date e condizioni sono nella sezione sui modelli; le offerte cambiano spesso, verifica su tesla.com/it_it prima di ordinare.
+Sì: il referral (1.000 km di ricariche), il bonus permuta di 2.980 € (solo sulla Model Y Trazione Posteriore: non vale per Model 3 né per le Model Y Premium e Performance), finanziamento e leasing a tasso promozionale sulle versioni a trazione posteriore e 1 mese di prova del Tesla Assisted Driving. Date e condizioni sono nella sezione sui modelli; le offerte cambiano spesso, verifica su tesla.com/it_it prima di ordinare.
 
 **Meglio Model 3 o Model Y con il Tesla Referral?**
-Entrambe ottengono i 1.000 km. Da proprietario di tutte e due: la Model 3 è una berlina più sportiva, consuma meno e costa meno (da 37.976 €); la Model Y è un SUV più alto e comodo, con molto più spazio (2.118 litri di carico totale contro 682). Per famiglia e viaggi: Model Y. Per dinamica e consumi: Model 3.
+Entrambe ottengono i 1.000 km. Da proprietario di tutte e due: la Model 3 è una berlina più sportiva, consuma meno e costa meno (da 36.990 €); la Model Y è un SUV più alto e comodo, con molto più spazio (2.118 litri di carico totale contro 682). Per famiglia e viaggi: Model Y. Per dinamica e consumi: Model 3.
 
 **La mia Tesla avrà la guida assistita in città con il nuovo TAD?**
 Sì. Con il Tesla Assisted Driving (TAD), approvato in via provvisoria in Italia il 20 novembre 2026, la guida assistita arriva anche in città (incroci, semafori, rotonde, svolte). È un sistema di livello 2, quindi guida assistita e non autonoma: resti sempre attento e responsabile. Si paga in abbonamento, 99 €/mese dopo 1 mese di prova, e richiede l'Hardware 4, presente sulle Model 3 e Model Y nuove.
